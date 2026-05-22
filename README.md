@@ -66,11 +66,11 @@ I care about algorithm systems that are not only accurate, but also **deployable
 
 On Zhihu, I write about **recommendation algorithms**, **search and recommendation systems**, **causal inference**, **LLM x RecSys**, and **applied machine learning**.
 
-As of May 2026, my public Zhihu profile records:
+As of May 22, 2026, my public Zhihu profile records:
 
-- 10,549 followers
-- 173 answers
-- 29 articles
+- 10,737 followers
+- 175 answers
+- 39 articles
 
 I also run the WeChat public account: **机器学习与商业智能前沿**.
 
