@@ -1,98 +1,92 @@
-## Hi there, I'm Guo Xun. 👋
+## Hi there, I'm Guo Xun.
 
-I work on **search and recommendation**, **LLM algorithms**, **machine learning**, and **recommender systems**. My long-term focus is on building **practical and scalable intelligent systems** that connect retrieval, ranking, causal inference, and product-facing algorithm design.
+I work on **search, ads, and recommendation systems**, with a long-running focus on **ranking**, **recommender systems**, **causal inference**, and **industrial machine learning**.
 
-### 🤝 Research Collaboration
-
-I am open to discussions and collaboration on topics related to:
-
-- Search, ads, and recommendation algorithms
-- Recommender systems and ranking optimization
-- Causal inference for industrial ML systems
-- Data mining and practical machine learning
-- LLM applications for search and recommendation
-
-If you are exploring similar directions, feel free to reach out.
+Recently, I have been exploring how **LLMs, generative recommendation, and agentic systems** can reshape production search and recommendation: from retrieval-ranking-reranking pipelines to tool-using agents, decision traces, online evaluation, and product-facing algorithm design.
 
 ---
 
-### 🌱 Research Interests
+### Current Focus
 
-My interests center on making algorithm systems more useful in real production environments. I am especially interested in the following directions:
+- **Agentic Search & Recommendation**
+  Building lightweight agent frameworks for search and recommendation systems, where recall, ranking, reranking, explanation, and critique can be coordinated as specialized agents.
 
-#### 🔎 1. Search and Recommendation Systems
+- **LLM4Rec & Generative Recommendation**
+  Tracking and writing about industrial LLM4Rec systems, especially end-to-end generative recommendation, semantic IDs, recommendation scaling laws, and large ranking models.
 
-Search and recommendation systems are where algorithm research directly meets product value. I care about:
+- **Causal Inference for Industrial ML**
+  Studying how causal methods, bias-aware evaluation, and counterfactual thinking can make recommendation and ranking systems more reliable.
 
-- **Retrieval, ranking, and matching**
-- **Recommendation strategy optimization**
-- **User modeling and personalization**
-- **Large-scale recommendation system evolution**
-
-#### ⚖️ 2. Causal Inference and Data Mining
-
-To make decision systems more reliable, I pay close attention to:
-
-- **Causal inference in recommendation and ranking**
-- **Evaluation and decision-making under bias**
-- **High-value signal mining from large-scale data**
-
-#### 🤖 3. LLM and Applied Machine Learning
-
-As foundation models become part of industrial stacks, I am interested in:
-
-- **LLM techniques for search and recommendation**
-- **Bridging classical ML and modern foundation models**
-- **Turning algorithm ideas into deployable systems**
+- **Knowledge Sharing**
+  Turning paper reading, engineering notes, and industrial algorithm observations into reusable public notes on Zhihu and GitHub.
 
 ---
 
-### 💡 Mission
+### Recent Work
 
-My goal is to bridge **algorithm research**, **industrial recommendation systems**, and **knowledge sharing**, so that machine learning methods can better serve the continuous evolution of search and recommendation products.
+- [AgenticRec](https://github.com/guoxun/AgenticRec)
+  A lightweight agentic framework for search and recommendation. It turns the classic recall-ranking-reranking pipeline into a council of agents, with tool orchestration, optional LLM reasoning, observable decision traces, and a built-in benchmark loop.
 
-I care not only about model quality, but also about whether a method is explainable, deployable, and useful in practice.
+- [LLM4Rec-Papers](https://github.com/guoxun/LLM4Rec-Papers)
+  Reading notes on LLM4Rec and industrial generative recommendation, including the One-series systems, semantic ID/tokenization, RL preference alignment, OneSearch/OneMall/OneLoc, and RankMixer-style industrial ranking scaling.
 
----
+- [PaperNotes](https://github.com/guoxun/PaperNotes)
+  A curated archive of Zhihu paper notes covering recommender systems, causal inference, LLM x search/recommendation, conference paper collections, and deep-dive technical summaries.
 
-### 🧭 Background & Experience
-
-- 🎓 **Academic Training**  
-  I studied **Computer Science and Technology** at **Beijing Jiaotong University** from **2011 to 2015**, and later pursued joint training in **Computer Science and Technology** at **Peking University** from **2015 to 2017**.
-
-- 💼 **Industry Experience**  
-  I have worked in algorithm-related roles across **Huawei**, **Alibaba Group**, and **Baidu**, with a continuing focus on search, recommendation, and machine learning systems.
+- [kcicpt-matlab](https://github.com/guoxun/kcicpt-matlab)
+  MATLAB implementation of the Kernel Conditional Independence Cluster Permutation Test and its integration with the PC algorithm for regulatory/Bayesian network structure learning.
 
 ---
 
-### 💡 Writing & Code
+### Research Interests
 
-📚 **Knowledge Sharing**  
-On Zhihu, I write about topics including **recommendation algorithms**, **recommender systems**, **search and recommendation**, **causal inference**, and **computational biology**.
+I care about algorithm systems that are not only accurate, but also **deployable, explainable, measurable, and useful in real products**.
 
-As of **May 2026**, my public Zhihu profile shows:
+- Retrieval, matching, ranking, reranking, and recommendation strategy optimization
+- User modeling, personalization, cold-start, and long-tail intent understanding
+- LLM applications for search, ads, recommendation, and decision systems
+- Generative recommendation, semantic item representation, and recommendation scaling
+- Causal inference, unbiased evaluation, and decision-making under feedback loops
+- Practical ML systems that connect research ideas with production constraints
 
-- **10,549 followers**
-- **173 answers**
-- **29 articles**
+---
+
+### Background
+
+- **Education**
+  B.S. in Computer Science and Technology, Beijing Jiaotong University, 2011-2015.
+  Joint training in Computer Science and Technology, Peking University, 2015-2017.
+
+- **Industry**
+  Algorithm-related work across Huawei, Alibaba Group, and Baidu, with a continuing focus on search, recommendation, ranking, and machine learning systems.
+
+---
+
+### Writing
+
+On Zhihu, I write about **recommendation algorithms**, **search and recommendation systems**, **causal inference**, **LLM x RecSys**, and **applied machine learning**.
+
+As of May 2026, my public Zhihu profile records:
+
+- 10,549 followers
+- 173 answers
+- 29 articles
 
 I also run the WeChat public account: **机器学习与商业智能前沿**.
 
-🧠 **Selected GitHub Projects**
+---
 
-- [LLM4Rec-Papers](https://github.com/guoxun/LLM4Rec-Papers): in-depth reading notes on the One-series generative recommendation system (OneRec, OneLoc, OneMall, RankMixer, etc.), synced from Zhihu
-- [PaperNotes](https://github.com/guoxun/PaperNotes): curated paper reading notes on recommender systems, causal inference, and LLM×RecSys (synced from Zhihu)
-- [kcicpt-matlab](https://github.com/guoxun/kcicpt-matlab): MATLAB implementation of KCICPT algorithm for Bayesian network structure learning (graduate research)
+### Selected Older Projects
+
 - [AI_game](https://github.com/guoxun/AI_game): browser game experiments built with Codex
-- [Editor-Qt](https://github.com/guoxun/Editor-Qt): a game editor similar to RPG Maker
 - [pytorch-vdsr](https://github.com/guoxun/pytorch-vdsr): PyTorch implementation of VDSR
-- [Lipreading_DBN](https://github.com/guoxun/Lipreading_DBN): visual speech recognition using Deep Belief Network
 - [PRMLT](https://github.com/guoxun/PRMLT): MATLAB implementations of machine learning algorithms from PRML
+- [Lipreading_DBN](https://github.com/guoxun/Lipreading_DBN): visual speech recognition with Deep Belief Networks
+- [Editor-Qt](https://github.com/guoxun/Editor-Qt): a game editor similar to RPG Maker
 
 ---
 
-### 📫 Get in Touch
+### Contact
 
-- 💬 [Zhihu (知乎)](https://www.zhihu.com/people/guo-xun-16)
-- 💻 [GitHub](https://github.com/guoxun)
-
+- [Zhihu](https://www.zhihu.com/people/guo-xun-16)
+- [GitHub](https://github.com/guoxun)
