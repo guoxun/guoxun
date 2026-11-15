@@ -8,6 +8,9 @@ Recently, I have been exploring how **LLMs, generative recommendation, and agent
 
 ### Current Focus
 
+- **Self-Driving Algorithm Iteration**
+  Porting autoresearch-style autonomous experiment loops to search/ads/rec algorithms: ratchet gates, end-to-end delivery alignment, parallel research branches, and a self-improving org whose program code evolves under human approval.
+
 - **Agentic Search & Recommendation**
   Building lightweight agent frameworks for search and recommendation systems, where recall, ranking, reranking, explanation, and critique can be coordinated as specialized agents.
 
@@ -24,8 +27,17 @@ Recently, I have been exploring how **LLMs, generative recommendation, and agent
 
 ### Recent Work
 
+- [AlgoPilot](https://github.com/guoxun/AlgoPilot)
+  A self-driving algorithm iteration org for search/ads/rec — autoresearch ported to SAR with an extra "delivery gate": every offline gain must survive an end-to-end session simulation (models pick their own exposures, users respond via the true causal pCTR) and an alignment ledger records how much of each offline win actually ships.
+
+- [AgenticRec2.0](https://github.com/guoxun/AgenticRec2.0)
+  The AgenticRec council rebuilt as plugins on DeepSeek Harness core ideas: reversible effects, typed events, append-only session logs, and profile/patch composition — add features without touching the main loop.
+
 - [AgenticRec](https://github.com/guoxun/AgenticRec)
   A lightweight agentic framework for search and recommendation. It turns the classic recall-ranking-reranking pipeline into a council of agents, with tool orchestration, optional LLM reasoning, observable decision traces, and a built-in benchmark loop.
+
+- [OneFeed](https://github.com/guoxun/OneFeed)
+  A unified generative framework for feed content enhancement and query generation (arXiv:2606.07972), with the LaTeX source of the paper.
 
 - [LLM4Rec-Papers](https://github.com/guoxun/LLM4Rec-Papers)
   Reading notes on LLM4Rec and industrial generative recommendation, including the One-series systems, semantic ID/tokenization, RL preference alignment, OneSearch/OneMall/OneLoc, and RankMixer-style industrial ranking scaling.
