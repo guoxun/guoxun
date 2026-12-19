@@ -22,9 +22,6 @@ I also run a multi-platform technical IP around **`搜索推荐 | 大模型 | �
 - **Causal Inference for Industrial ML**
   Studying how causal methods, bias-aware evaluation, and counterfactual thinking can make recommendation and ranking systems more reliable.
 
-- **Multi-Platform Knowledge Sharing**
-  One topic, four formats: **Zhihu** deep-dives, **WeChat Official Account** long-form articles & visual cards (`贴图`), **Xiaohongshu** 3:4 infographic notes, and **GitHub** open-source archives.
-
 ---
 
 ### Recent Work
